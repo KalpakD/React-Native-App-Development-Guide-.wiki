@@ -1,0 +1,10 @@
+# Welcome to the React-Native-App-Development-Guide- wiki!
+
+1. Create a react native project with the latest version.
+2. Install React Navigation for all the transition/navigation between the pages -
+    *  https://reactnavigation.org/
+3. Set up Navigation type based on your requirement like stack, tab or Drawer Navigation.
+4.Develop a beautiful Splash screen which will show the launch of your application, I see 2 option for that -  
+   * https://github.com/crazycodeboy/react-native-splash-screen  -or-
+   * https://github.com/zoontek/react-native-bootsplash
+
