@@ -7,5 +7,5 @@
 4.Develop a beautiful Splash screen which will show the launch of your application, I see 2 option for that -  
    * https://github.com/crazycodeboy/react-native-splash-screen  -or-
    * https://github.com/zoontek/react-native-bootsplash -or- 
-   * https://medium.com/@rfontes/splash-screens-on-react-native-without-libs-b487d08264ee  (create your own without lib) 
+   * https://medium.com/@rfontes/splash-screens-on-react-native-without-libs-b487d08264ee  (create your own without library) 
 
