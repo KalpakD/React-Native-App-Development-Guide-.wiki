@@ -8,7 +8,9 @@
    * https://github.com/crazycodeboy/react-native-splash-screen  -or-
    * https://github.com/zoontek/react-native-bootsplash -or- 
    * https://medium.com/@rfontes/splash-screens-on-react-native-without-libs-b487d08264ee  (create your own without library) 
-5. Common Component for Internet Connectivity check.
-6. Common Alert component(Custom as per you app requirement).
+5. Common Component for Internet Connectivity check -
+   * https://github.com/react-native-netinfo/react-native-netinfo
+6. Common Alert component(Custom as per you app requirement)-
+  
 7. Dark theme/ light theme implementation.
 
