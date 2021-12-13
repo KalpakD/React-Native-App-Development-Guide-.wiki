@@ -11,8 +11,8 @@
 5. Common Component for Internet Connectivity check -
    * https://github.com/react-native-netinfo/react-native-netinfo
 6. Set Up your Status Bars and Safe Area View (mainly for ios) for the application.
-7. Common Alert component(Custom as per you app requirement)-
+7. Dark theme/ light theme implementation.
   
-8. Dark theme/ light theme implementation.
+8. Common Alert component(Custom as per you app requirement)-
 9. Unit test cases for all files.
 
